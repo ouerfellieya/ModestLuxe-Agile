@@ -10,3 +10,5 @@ de broderie de 30 DT.
 ## Vérification
 Contrôler que le prix affiché est correctement mis à jour
 après la personnalisation de l'abaya.
+
+Ticket Jira associé : MLX-12
